@@ -1,4 +1,4 @@
-import {profile} from "@/lib/data";
+import {profile, replyWindow} from "@/lib/data";
 import {siteUrl} from "@/lib/site";
 
 /**
@@ -89,7 +89,7 @@ export function autoReplyHtml(opts: { safeFirst: string }) {
         "Your message landed safely.",
         `${label("&#9679;&nbsp; Message received")}
 <h1 style="margin:0 0 24px;font-family:${SERIF};font-size:40px;line-height:1.1;font-weight:400;color:${C.ink}">Hi ${safeFirst},<br /><em style="color:${C.accent}">thanks for reaching out.</em></h1>
-<p style="margin:0 0 32px;font-family:${SANS};font-size:16px;line-height:1.65;color:${C.ink}">Your message landed safely. I read everything personally and will get back to you within a couple of days.</p>
+<p style="margin:0 0 32px;font-family:${SANS};font-size:16px;line-height:1.65;color:${C.ink}">Your message landed safely. I read everything personally and usually reply within ${replyWindow}.</p>
 ${button(siteUrl, "Visit the portfolio")}
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:36px 0 0"><tr>
 <td style="border-top:1px solid ${C.ink};padding-top:18px;font-family:${SERIF};font-size:20px;color:${C.ink}">&mdash; ${profile.name}

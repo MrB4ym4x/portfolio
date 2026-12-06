@@ -5,6 +5,7 @@ import {ArrowUpRight, Check, LoaderCircle} from "lucide-react";
 import {useState, type FormEvent} from "react";
 import {Turnstile} from "@/components/Turnstile";
 import {Magnetic} from "@/components/ui/motion";
+import {replyWindow} from "@/lib/data";
 import {cn, EASE_OUT} from "@/lib/utils";
 
 type Status = "idle" | "sending" | "sent" | "error";
@@ -87,7 +88,7 @@ export function ContactForm() {
                             Message <span className="font-serif font-normal italic tracking-[-0.04em]">received.</span>
                         </p>
                         <p className="mt-5 max-w-md text-lg leading-snug">
-                            Thanks for reaching out — I read everything personally and will reply within a couple of days.
+                            Thanks for reaching out. I read everything personally and usually reply within {replyWindow}.
                         </p>
                         <button
                             type="button"

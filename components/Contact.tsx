@@ -49,16 +49,15 @@ export function Contact() {
 
             <div className="wrap pb-10 pt-24 md:pt-36">
                 <SectionLabel index="06" title="Contact"/>
-
                 <h2 className="display mt-14 text-[clamp(4rem,14.2vw,15.5rem)] lg:mt-20">
                     <MaskText
                         lines={[
                             "Let’s build",
                             "something",
                             <span key="u" className="inline-flex items-baseline gap-[0.05em]">
-                <span className="font-serif font-normal italic tracking-[-0.04em]">uncommon</span>
-                <span className="inline-block size-[0.14em] bg-ink"/>
-              </span>,
+                                <span className="font-serif font-normal italic tracking-[-0.04em]">uncommon</span>
+                                <span className="inline-block size-[0.14em] bg-ink"/>
+                            </span>,
                         ]}
                         lineClasses={["", "lg:pl-[1.1em]", "lg:pl-[0.3em]"]}
                     />
@@ -115,10 +114,9 @@ export function Contact() {
                                             data-cursor="link"
                                             className="group flex min-h-11 items-center justify-between py-3.5 text-xl font-medium tracking-tight transition-[padding] duration-500 hover:pl-3"
                                         >
-                      <span className="flex items-center gap-3.5">
-                        <Icon className="size-4.5"/>
-                          {s.label}
-                      </span>
+                                            <span className="flex items-center gap-3.5">
+                                                <Icon className="size-4.5"/>{s.label}
+                                            </span>
                                             <ArrowUpRight
                                                 className="size-5 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
                                                 strokeWidth={1.5}
@@ -136,12 +134,12 @@ export function Contact() {
                     className="mono-label mt-24 flex flex-col gap-4 border-t border-ink pt-6 md:mt-36 md:flex-row md:items-center md:justify-between">
                     <span>© 2026 {profile.name}. All rights reserved.</span>
                     <span className="flex items-center gap-2">
-            <span className="size-1.5 animate-blink rounded-full bg-ink"/>
+                        <span className="size-1.5 animate-blink rounded-full bg-ink"/>
                         <span>
                             {profile.location}, {profile.country}
                             <span className="tabular-nums"> — {time ? `${time} local` : "local time"}</span>
                         </span>
-          </span>
+                    </span>
                     <button
                         type="button"
                         data-cursor="link"

@@ -1,5 +1,5 @@
 import {Resend} from "resend";
-import {profile} from "@/lib/data";
+import {profile, replyWindow} from "@/lib/data";
 import {autoReplyHtml, ownerEmailHtml} from "@/lib/email-templates";
 
 const MAX = {name: 100, email: 254, message: 5000} as const;
@@ -158,7 +158,7 @@ export async function POST(request: Request) {
             to: email,
             replyTo: to,
             subject: `Got your message, ${first}`,
-            text: `Hi ${first},\n\nThanks for reaching out — your message landed safely and I'll reply within a couple of days.\n\n— ${profile.name}`,
+            text: `Hi ${first},\n\nThanks for reaching out — your message landed safely and I usually reply within ${replyWindow}.\n\n— ${profile.name}`,
             html: autoReplyHtml({safeFirst: escapeHtml(first)}),
         });
         if (replyError) console.error("[contact] auto-reply failed:", replyError);

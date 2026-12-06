@@ -48,6 +48,7 @@ function Item({item}: { item: CredentialItem }) {
 
 export function Credentials() {
     if (!credentials.show) return null;
+    const groups = credentials.groups.filter((g) => g.items.length > 0);
     return (
         <div className="mt-24 border-t border-ink pt-8 md:mt-32">
             <Reveal className="flex flex-col gap-3 md:flex-row md:items-baseline md:justify-between">
@@ -56,7 +57,7 @@ export function Credentials() {
             </Reveal>
 
             <div className="mt-8 grid gap-x-8 gap-y-10 md:grid-cols-2">
-                {credentials.groups.map((g, i) => (
+                {groups.map((g, i) => (
                     <Reveal key={g.label} delay={i * 0.08}>
                         <h4 className="font-serif text-[1.7rem] italic leading-none">{g.label}</h4>
                         <ul className="mt-5">

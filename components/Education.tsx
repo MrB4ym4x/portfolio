@@ -61,7 +61,14 @@ export function Education() {
                                     transition={{duration: 0.9, ease: EASE_OUT, delay: i * 0.06}}
                                 >
                                     <div className="flex items-baseline justify-between gap-6">
-                                        <span className="mono-label text-ink/75">{e.period}</span>
+                                        <span className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                                            <span className="mono-label text-ink/75">{e.period}</span>
+                                            {e.current && (
+                                                <span className="mono-label inline-flex items-center gap-2">
+                                                    <span aria-hidden className="size-1.5 rounded-full bg-accent"/> Current
+                                                </span>
+                                            )}
+                                        </span>
                                         <span className="mono-label">0{i + 1}</span>
                                     </div>
                                     <h3

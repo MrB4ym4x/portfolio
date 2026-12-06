@@ -8,12 +8,12 @@ export const profile = {
     location: "Sudbury, ON",
     country: "Canada",
     timeZone: "America/Toronto",
-    email: "sitaramoli1998@gmail.com",
+    email: "baymaxjr@proton.me",
     cv: "/Sitaram-Oli-CV.pdf",
 } as const;
 
 export const socials = [
-    {id: "github", label: "GitHub", href: "https://github.com/b4ym4xjr"},
+    {id: "github", label: "GitHub", href: "https://github.com/MrB4ym4x"},
     {id: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/in/sita-ram-oli-a35740208/"},
     {id: "youtube", label: "YouTube", href: "https://www.youtube.com/@MrBaymaxx"},
 ] as const;
@@ -49,6 +49,8 @@ export const about = {
     ],
 } as const;
 
+export const replyWindow = "48 hours";
+
 export type CredentialItem = {
     title: string;
     meta: string;
@@ -64,13 +66,13 @@ export const credentials: {
     availability: {
         open: true,
         status: "Open to opportunities",
-        response: "Usually replies within 48 hours",
+        response: `Usually replies within ${replyWindow}`,
     },
     groups: [
         {
             label: "Certifications",
             items: [
-                {title: "Jr Penetration Tester", meta: "TryHackMe · 2026"},
+                {title: "Jr Penetration Tester", meta: "TryHackMe · 2026", href: "https://tryhackme.com/p/MrBaymax"},
             ],
         },
         {
@@ -102,7 +104,6 @@ export type Project = {
     href: string;
 };
 
-// PLACEHOLDER projects — rename, re-describe and re-link to your real work.
 export const projects: Project[] = [
     {
         index: "01",
@@ -121,7 +122,7 @@ export const projects: Project[] = [
         tone: "mist",
         accentClass: "right-[9%] top-[12%] aspect-square w-[20%]",
         accentShape: "circle",
-        href: "https://github.com/b4ym4xjr",
+        href: "https://github.com/MrB4ym4x",
     },
     {
         index: "02",
@@ -139,7 +140,7 @@ export const projects: Project[] = [
         tone: "paper",
         accentClass: "left-[10%] top-[8%] h-[26%] w-[2.5%]",
         accentShape: "bar",
-        href: "https://github.com/b4ym4xjr",
+        href: "https://github.com/MrB4ym4x",
     },
     {
         index: "03",
@@ -223,11 +224,10 @@ export const experience: Job[] = [
         place: "Nepal",
         // PLACEHOLDER blurb — describe what you actually built and owned here.
         blurb:
-            "Analyzed software requirements to develop robust applications and write industrystandard code. I focused on performing unit tests to" +
-            " validate functionality and ensure high standards of software\n" +
-            "quality. My role involved conducting code reviews to maintain coding efficiency and debug software defects,\n" +
-            "resulting in improved system performance. I also produced detailed technical documentation to support\n" +
-            "development processes and collaborated on various related tasks to drive project success.",
+            "Analyzed software requirements to develop robust applications and write industry-standard code. I focused on performing unit tests to " +
+            "validate functionality and ensure high standards of software quality. My role involved conducting code reviews to maintain coding " +
+            "efficiency and debug software defects, resulting in improved system performance. I also produced detailed technical documentation to " +
+            "support development processes and collaborated on various related tasks to drive project success.",
     },
     {
         period: "May 2023 — May 2024",
@@ -235,12 +235,11 @@ export const experience: Job[] = [
         org: "Cedargate",
         place: "Nepal",
         blurb:
-            "Developed software solutions in Java, following object-oriented design principles and industry standards. My\n" +
-            "role involved implementing UI/UX designs with HTML and CSS, analyzing existing systems, and producing\n" +
-            "estimates for enhancements. I worked with SQL databases to create tables, stored procedures, and functions. I\n" +
-            "conducted requirement analyses, maintained communication with subject matter experts, documented software\n" +
-            "functionality, and explored new APIs to integrate innovative features into our applications, ensuring longevity and\n" +
-            "facilitating upgrades.",
+            "Developed software solutions in Java, following object-oriented design principles and industry standards. My role involved " +
+            "implementing UI/UX designs with HTML and CSS, analyzing existing systems, and producing estimates for enhancements. I worked with " +
+            "SQL databases to create tables, stored procedures, and functions. I conducted requirement analyses, maintained communication with " +
+            "subject matter experts, documented software functionality, and explored new APIs to integrate innovative features into our " +
+            "applications, ensuring longevity and facilitating upgrades.",
     },
 ];
 
@@ -250,6 +249,7 @@ export type Study = {
     org: string;
     blurb: string;
     big?: boolean;
+    current?: boolean;
 };
 
 export const education: Study[] = [
@@ -260,6 +260,7 @@ export const education: Study[] = [
         blurb:
             "Graduate study in computational science, alongside my software engineering and security practice.",
         big: true,
+        current: true,
     },
     {
         period: "Completed 2021",
@@ -271,7 +272,7 @@ export const education: Study[] = [
 
 export const stats = [
     {big: "2", count: 2, suffix: "", label: "Years of Experience", icon: null},
-    {big: "10+", count: 10, suffix: "+", label: "Projects Delivered", icon: null},
+    {big: "5+", count: 10, suffix: "+", label: "Projects Delivered", icon: null},
     {big: "MSc", count: null, suffix: "", label: "Computational Science", icon: "cap"},
     {big: "Sudbury, ON", count: null, suffix: "", label: "Canada", icon: "pin"},
 ] as const;
